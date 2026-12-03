@@ -14,6 +14,22 @@ Spanish and English.
 [![Netlify](https://img.shields.io/badge/Netlify-deployed-00C7B7?logo=netlify&logoColor=white)](https://www.netlify.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
+<br />
+
+<a href="https://agomezsittima.dev">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset=".github/assets/screenshot-dark.png"
+    />
+    <img
+      src=".github/assets/screenshot-light.png"
+      alt="The portfolio's home page, showing the hero section with name, summary and contact buttons"
+      width="100%"
+    />
+  </picture>
+</a>
+
 </div>
 
 ## Features
