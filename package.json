@@ -13,13 +13,13 @@
     "netlify:deploy": "netlify deploy"
   },
   "dependencies": {
-    "@astrojs/netlify": "8.2.11",
-    "@astrojs/react": "7.1.2",
+    "@astrojs/netlify": "8.2.14",
+    "@astrojs/react": "7.1.9",
     "@lucide/astro": "^1.67.0",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.3.4",
     "@tanstack/react-form": "^1.33.5",
-    "astro": "7.4.5",
+    "astro": "7.4.14",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.67.0",
